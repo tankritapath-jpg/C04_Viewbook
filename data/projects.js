@@ -96,28 +96,24 @@ window.VIEWBOOK.projects = {
     ],
     photos: [
       {
-        src: "",
+        src: "assets/img/robot-1.jpg",
         placeholderPath: "assets/img/robot-1.jpg",
-        label: "Robot · 3D CAD",
-        caption: "Full Onshape assembly showing drivetrain and sorting gate"
+        label: "Robot · Hardware Build",
+        caption: "Acrylic chassis, controller board, and rotary sorting drum."
       },
       {
-        src: "",
-        placeholderPath: "assets/img/robot-2.jpg",
-        label: "Robot · Wiring",
-        caption: "Clean ESP32, motor driver, and battery layout inside chassis"
+        src: "assets/img/robot-2.mov",
+        placeholderPath: "assets/img/robot-2.mov",
+        label: "Robot · Test Clip 01",
+        caption: "Robot mechanism test clip."
       },
       {
-        src: "",
-        placeholderPath: "assets/img/robot-3.jpg",
-        label: "Robot · Arena Test",
-        caption: "Live practice run calibrating gemstone color sorting"
+        src: "assets/img/robot-3.mov",
+        placeholderPath: "assets/img/robot-3.mov",
+        label: "Robot · Test Clip 02",
+        caption: "Robot movement and testing demo."
       }
-    ],
-    reportLink: {
-      label: "Open Robot Progress Report (PDF)",
-      url: "#"
-    }
+    ]
   },
 
   project2: {

@@ -90,11 +90,15 @@
       .replace(/'/g, "&#39;");
   }
 
+  const isVideoSrc = (src) => /\.(mov|mp4|webm)(\?.*)?$/i.test((src || "").trim());
+
   function renderPhotoCard(photo, accentColor, key, frameCode) {
     const idx = galleryIndexByKey.has(key) ? galleryIndexByKey.get(key) : 0;
     const hasSrc = Boolean(photo.src && photo.src.trim());
     const mediaHtml = hasSrc
-      ? `<img src="${escapeHtml(photo.src)}" alt="${escapeHtml(photo.caption || photo.label)}" loading="lazy">`
+      ? isVideoSrc(photo.src)
+        ? `<video src="${escapeHtml(photo.src)}" muted loop playsinline autoplay preload="metadata"></video>`
+        : `<img src="${escapeHtml(photo.src)}" alt="${escapeHtml(photo.caption || photo.label)}" loading="lazy">`
       : `<div class="contact-sheet-ph">
            <span class="crop-mark crop-tl" aria-hidden="true"></span>
            <span class="crop-mark crop-tr" aria-hidden="true"></span>
@@ -1302,7 +1306,9 @@
       captionEl.textContent = item.caption || "";
 
       if (item.src && item.src.trim()) {
-        stage.innerHTML = `<img src="${escapeHtml(item.src)}" alt="${escapeHtml(item.caption || item.label)}">`;
+        stage.innerHTML = isVideoSrc(item.src)
+          ? `<video src="${escapeHtml(item.src)}" controls autoplay playsinline></video>`
+          : `<img src="${escapeHtml(item.src)}" alt="${escapeHtml(item.caption || item.label)}">`;
       } else {
         stage.innerHTML = `
           <div class="lightbox-placeholder">
