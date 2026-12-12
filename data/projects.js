@@ -128,7 +128,7 @@ window.VIEWBOOK.projects = {
       "Our second-half capstone where we scoped a user problem, designed the system architecture, built an interactive Release 1 prototype, and iterated through user feedback.",
     liveLink: {
       label: "Try Live Prototype ↗",
-      url: "https://expofinal-lyart.vercel.app"
+      url: "https://seatsense-kmutt.vercel.app"
     },
     slidesLink: {
       label: "View Progress Slides (Canva) ↗",

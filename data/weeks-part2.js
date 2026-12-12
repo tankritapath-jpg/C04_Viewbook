@@ -316,7 +316,7 @@ window.VIEWBOOK.weeksPart2 = [
     extraLinks: [
       {
         label: "Open Project Prototype ↗",
-        url: "https://expofinal-lyart.vercel.app"
+        url: "https://seatsense-kmutt.vercel.app"
       },
       {
         label: "View Progress Slides (Canva) ↗",
